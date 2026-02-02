@@ -1,0 +1,6 @@
+streamlit
+rapidfuzz
+jellyfish
+sentence-transformers
+pandas
+numpy
